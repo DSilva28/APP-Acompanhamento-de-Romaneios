@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pyo
+horarios.json
+.streamlit/
